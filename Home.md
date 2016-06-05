@@ -21,6 +21,6 @@ In one sentence :
 ## Constraints
 The process needs to fulfill:
 - The classes are dynamics. We add classes with new bottles, we remove classes when bottle leave the cellar.
-- The learning rate must be *very fast* since there is not a lot of input data.
+- The learning rate must be **very fast** since there is not a lot of input data.
 - The learning time should be quite fast? Not mandatory. If we add and remove bottles in row, learning can be batched a bit.
-- The classes are conservatives. If we add a classe (i.e. a bottle), the learning *must not* modify previous validated classes
+- The classes are conservatives. If we add a classe (i.e. a bottle), the learning **must not** modify previous validated classes
