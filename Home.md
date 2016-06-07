@@ -28,10 +28,12 @@ The process needs to fulfill:
 # Wine label preprocess
 ## Goal
 Extract and unwrap the wine label
+
 ## Label extraction
 - Threshold
 - FindCountours
+
 ## Unwrap
 - Line detector
-- Selection of the more vertical/longuest to get bottle side
+- Selection of the more vertical/longuest to get bottle sides
 - Unwrap with cylinder bottle hypothesis
