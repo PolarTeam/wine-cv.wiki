@@ -24,3 +24,14 @@ The process needs to fulfill:
 - The learning rate must be **very fast** since there is not a lot of input data.
 - The learning time should be quite fast? Not mandatory. If we add and remove bottles in row, learning can be batched a bit.
 - The classes are conservatives. If we add a classe (i.e. a bottle), the learning **must not** modify previous validated classes
+
+# Wine label preprocess
+## Goal
+Extract and unwrap the wine label
+## Label extraction
+- Threshold
+- FindCountours
+## Unwrap
+- Line detector
+- Selection of the more vertical/longuest to get bottle side
+- Unwrap with cylinder bottle hypothesis
