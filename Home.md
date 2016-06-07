@@ -36,4 +36,4 @@ Extract and unwrap the wine label
 ## Unwrap
 - Line detector
 - Selection of the more vertical/longuest to get bottle sides
-- Unwrap with cylinder bottle hypothesis
+- Unwrap with cylinder bottle hypothesis (like http://stackoverflow.com/questions/12017790/warp-image-to-appear-in-cylindrical-projection)
